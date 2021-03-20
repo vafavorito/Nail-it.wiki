@@ -1,2 +1,2 @@
 **Nail - it**
-* Home
+* [Home](https://github.com/vafavorito/Nail-it/wiki)
