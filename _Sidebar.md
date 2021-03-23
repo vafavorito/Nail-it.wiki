@@ -5,3 +5,8 @@
 * [Equipe](https://github.com/vafavorito/Nail-it/wiki/Equipe)
 * [Lista de Atividades de Negócio](https://github.com/vafavorito/Nail-it/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)
 * [Processos do Negócio](https://github.com/vafavorito/Nail-it/wiki/Processos-do-Neg%C3%B3cio)
+
+**Diagramas**
+
+* Casos de Uso
+* Diagrama de classes
