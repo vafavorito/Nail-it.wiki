@@ -12,3 +12,7 @@ Membros da Equipe
 # [Guilherme Cucio](https://github.com/GuiGa45)
 
 ### Aluno de Ciências da computação pelo Centro Universitário da FEI e estagiário em Logística central pela Mercedes-Benz Brasil. Amante de games e cultura geek, gosto de jogar vôlei quando possível. A meta é ir trabalhar e morar fora do Brasil, em Portugal ou na Alemanha e talvez Canadá.
+
+# [Bruno Jovenasso](https://github.com/Jovenasso)
+
+### Aluno de Ciências da Computação pelo Centro Universitário da FEI e aluno de Arquitetura e Urbanismo pelo Centro Universitário Belas Artes. Experiência na área de Redes de Computadores, tendo realizado o curso CCNA da Cisco. Fissurado em automação residêncial tenho como objetivo projetar uma casa totalmente automatizada. A meta é ter uma carreira de sucesso, não importa em qual país seja.
