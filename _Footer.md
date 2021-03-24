@@ -1,1 +1,0 @@
-![teste](https://i.imgur.com/KsrbCx8.jpg)
