@@ -1,1 +1,3 @@
-Descrição da empresa Nail- it
+# **Descrição da empresa Nail- it**
+
+A Nail-it é uma das maiores empresas no ramo de prestação de serviços, nossa plataforma é totalmente moldada para que facilite a interação entre o cliente e prestador, possibilitando que o prestador divulgue seus serviços de maneira detalhada para que um cliente goste e queira contratar! Não temos restrições de serviços, aceitamos pintores, pedreiros, eletricistas, inclusive empresas! Está esperando o que? Venha fazer parte da nossa sociedade.
