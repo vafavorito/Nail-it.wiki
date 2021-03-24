@@ -1,5 +1,3 @@
-# Lista de Atividades de Negócios
-
 ## Cliente
 ### Atividades Orbigatórias
 * Escolha dos serviços desejados
