@@ -17,13 +17,6 @@
 * Realizar o serviço na data agendada
 * Aguardar o recebimento do pagamento
 
-## Gestor
-### Atividades Obrigatórias
-* Registro de motivos de recusa de serviços por parte do prestador
-* Registro de agendamentos
-* Registro de pagamentos
-* Avaliar, aprovar e cadastrar novos prestadores
-
 ## Nail It
 ### Atividades Obrigatórias
 * Facilita o cliente de encontrar o prestador correto para o serviço desejado
@@ -31,3 +24,7 @@
 * Solicita a avaliação do serviço do prestador para o cliente
 * Solicita a avaliação do cliente para o prestador
 * Facilita o pagamento e recebimento dos créditos do serviço
+* Registro de motivos de recusa de serviços por parte do prestador
+* Registro de agendamentos
+* Registro de pagamentos
+* Avaliar, aprovar e cadastrar novos prestadores
