@@ -1,1 +1,1 @@
-[img]https://i.imgur.com/7At9hPh.jpg[/img]
+[Imgur](https://imgur.com/7At9hPh)
