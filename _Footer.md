@@ -27,7 +27,7 @@
 * Avaliar, aprovar e cadastrar novos prestadores
 
 ## Nail It
-## Atividades Obrigatórias
+### Atividades Obrigatórias
 * Facilita o cliente de encontrar o prestador correto para o serviço desejado
 * Facilita o prestador de encontrar o serviço do qual é capaz de solucionar
 * Solicita a avaliação do serviço do prestador para o cliente
