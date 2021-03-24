@@ -9,4 +9,4 @@
 **Diagramas**
 
 * [Casos de Uso](https://github.com/vafavorito/Nail-it/wiki/Casos-de-Uso)
-* [Diagrama de classes](Diagrama de Classes)
+* [Diagrama de classes](https://github.com/vafavorito/Nail-it/wiki/Diagrama-de-Classes)
