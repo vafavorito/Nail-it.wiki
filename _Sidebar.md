@@ -8,6 +8,6 @@
 
 **Diagramas**
 
-* [Casos de Uso](https://github.com/vafavorito/Nail-it/wiki/Casos-de-Uso)
+
 * [Diagrama de classes](https://github.com/vafavorito/Nail-it/wiki/Diagrama-de-Classes)
 * [Protótipo](https://github.com/vafavorito/Nail-it/wiki/Prot%C3%B3tipo)
