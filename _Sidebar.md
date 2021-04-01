@@ -11,3 +11,4 @@
 
 * [Diagrama de classes](https://github.com/vafavorito/Nail-it/wiki/Diagrama-de-Classes)
 * [Protótipo](https://github.com/vafavorito/Nail-it/wiki/Prot%C3%B3tipo)
+* [História do Usuário](https://github.com/vafavorito/Nail-it/projects/2)
