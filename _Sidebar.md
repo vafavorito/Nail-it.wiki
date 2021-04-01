@@ -5,10 +5,11 @@
 * [Equipe](https://github.com/vafavorito/Nail-it/wiki/Equipe)
 * [Lista de Atividades de Negócio](https://github.com/vafavorito/Nail-it/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)
 * [Processos do Negócio](https://github.com/vafavorito/Nail-it/wiki/Processos-do-Neg%C3%B3cio)
+* [História do Usuário](https://github.com/vafavorito/Nail-it/projects/2)
 
 **Diagramas**
 
 
 * [Diagrama de classes](https://github.com/vafavorito/Nail-it/wiki/Diagrama-de-Classes)
 * [Protótipo](https://github.com/vafavorito/Nail-it/wiki/Prot%C3%B3tipo)
-* [História do Usuário](https://github.com/vafavorito/Nail-it/projects/2)
+
