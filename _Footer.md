@@ -1,1 +1,1 @@
-![Registro de Cliente](https://imgur.com/u54m3zj)
+![Registro de Cliente](https://i.imgur.com/ZYan0jm.gif)
