@@ -47,3 +47,19 @@ Nessa etapa o cliente poderá escolher o tipo de serviço desejado e após isso 
 Nessa etapa o cliente poderá escolher o prestador que desejar, enviando uma solicitação para o prestador aprovar ou não.
 
 ![seleção e escolha](https://user-images.githubusercontent.com/70040215/113519562-73152a80-9563-11eb-99e3-8fcf05446e5b.gif)
+
+# Perfil e informações da plataforma
+
+O usuário (cliente ou prestador) tem os mesmos atributos no perfil que consiste em pagamento, saldo, solicitações, mensagens e etc. Ambos também tem o mesmo acesso às informações da plataforma (suporte, política de privacidade e reportar).
+
+### Perfil
+
+Aqui o usuário terá acesso de informações de compra/recebimento, envio de mensagens, notificações, solicitações, cadastro de forma de pagamento, registro de pagamentos efetuados/recebidos e diversos outras opções.
+
+![Perfil](https://user-images.githubusercontent.com/70040215/113519784-e10e2180-9564-11eb-8ba2-74c5f1593710.gif)
+
+### Informações da plataforma
+
+Nessa parte da plataforma o usuário terá acesso as politicas da plataforma, reportar erros ou problemas para a parte de suporte ou enviar um e-mail direto para nossa equipe de suporte acerca do assunto que gostaria de abordar (dúvidas, problemas e etc).
+
+![infos](https://user-images.githubusercontent.com/70040215/113519784-e10e2180-9564-11eb-8ba2-74c5f1593710.gif)
