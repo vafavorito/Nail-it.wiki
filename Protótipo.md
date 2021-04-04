@@ -33,3 +33,17 @@ Para realizar o acesso, o usuário deverá entrar com os seus dados, sendo eles:
 Nessa etapa ele tem a opção de resgatar sua senha caso não se lembre e/ou ir direto para a tela de registro.
 
 ![Tela de login](https://user-images.githubusercontent.com/70040215/113519376-28df7980-9562-11eb-8cd5-6460a4a19ec9.gif)
+
+# Seleção e escolha de prestador
+
+O cliente terá uma diversidade de opções tanto de prestador quando de tipo de serviço! 
+
+### Seleção
+
+Nessa etapa o cliente poderá escolher o tipo de serviço desejado e após isso ele terá acesso aos prestadores desse serviço e suas propriedades, bem como: avaliações, informações e descrições.
+
+### Escolha
+
+Nessa etapa o cliente poderá escolher o prestador que desejar, enviando uma solicitação para o prestador aprovar ou não.
+
+![seleção e escolha](https://user-images.githubusercontent.com/70040215/113519562-73152a80-9563-11eb-99e3-8fcf05446e5b.gif)
