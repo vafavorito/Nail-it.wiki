@@ -9,4 +9,5 @@ Para realizar o cadastro como cliente, o usuário deverá preencher as informaç
 ![Registro de Cliente](https://user-images.githubusercontent.com/70040215/113519099-7e1a8b80-9560-11eb-87a8-156c0de529d3.gif)
 
 
-# Registro de prestadores
+# Registro de prestadores 
+![Registro de Prestador](https://user-images.githubusercontent.com/70040215/113519099-7e1a8b80-9560-11eb-87a8-156c0de529d3.gif)
