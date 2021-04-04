@@ -62,4 +62,4 @@ Aqui o usuário terá acesso de informações de compra/recebimento, envio de me
 
 Nessa parte da plataforma o usuário terá acesso as politicas da plataforma, reportar erros ou problemas para a parte de suporte ou enviar um e-mail direto para nossa equipe de suporte acerca do assunto que gostaria de abordar (dúvidas, problemas e etc).
 
-![infos](https://user-images.githubusercontent.com/70040215/113519784-e10e2180-9564-11eb-8ba2-74c5f1593710.gif)
+![infos](https://user-images.githubusercontent.com/70040215/113519926-e61fa080-9565-11eb-8c76-1e5ca30cc540.gif)
