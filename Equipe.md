@@ -19,4 +19,4 @@ Membros da Equipe
 
 # [Vanessa Favorito](https://github.com/vafavorito)
 
-### Aluna de Ciência da Computação pelo Centro Universitário FEI. Atualmente estagiária de SAP na KOSTAL Brasil, participo do projeto de expansão do SAP na empresa, atuando na área de testes e suporte ao usuário do mesmo, trabalhou na Niágara Corretora de seguros, atuando na área de Marketing e atendimento ao cliente. Apaixonada por natureza e tecnologia, adora animais, livros, jogos e viajar. 
+### Aluna de Ciência da Computação pelo Centro Universitário FEI. Atualmente estagiária de SAP na KOSTAL Brasil, participa do projeto de expansão do SAP na empresa, atuando na área de testes e suporte ao usuário do mesmo, trabalhou na Niágara Corretora de seguros, atuando na área de Marketing e atendimento ao cliente. Apaixonada por natureza e tecnologia, adora animais, livros, jogos e viajar. 
