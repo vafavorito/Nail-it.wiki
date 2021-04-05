@@ -17,4 +17,4 @@ O cliente deseja contratar um serviço
 
 O cliente deseja reagendar a data do serviço
 
-![reagendamento](https://i.imgur.com/X1Voxy5.png)
+![reagendamento](https://i.imgur.com/XRbI8Uu.png)
