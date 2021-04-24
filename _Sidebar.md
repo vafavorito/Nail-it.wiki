@@ -11,5 +11,6 @@
 
 
 * [Diagrama de classes](https://github.com/vafavorito/Nail-it/wiki/Diagrama-de-Classes)
+* [Diagrama de sequência](https://github.com/vafavorito/Nail-it/wiki/Diagrama-de-Sequ%C3%AAncia)
 * [Protótipo](https://github.com/vafavorito/Nail-it/wiki/Prot%C3%B3tipo)
 
