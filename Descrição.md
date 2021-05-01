@@ -7,7 +7,7 @@ contratar um prestador de serviços.
 
 Pode-se encontrar vários tipos de serviços integrados
 dentro da Nail it, onde os prestadores (pedreiros,
-encanadores e entre outros) podem oferecer seus serviços e
+encanadores, pintores, eletricistas, jardineiros entre outros) podem oferecer seus serviços e
 serem avaliados por ele. Já quem deseja contratar, terá um
 leque de profissionais disponíveis, podendo escolher tanto
 pelas avaliações ou pelo custo que o profissional exige por
