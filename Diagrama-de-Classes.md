@@ -1,5 +1,5 @@
 
- ![Diagramas de classes](https://i.imgur.com/DrLLAJK.png)
+ ![Diagramas de classes](https://i.imgur.com/545okRY.jpg)
 
 ***
 ## Dicionário de Dados
@@ -11,7 +11,7 @@
 * #### Domínio: podem ser numérico, texto, data e boleano. 
 
 
-#### Classes presentes no diagrama:
+#### Classes:
 * Carteira do Prestador:
 ![CarteiraPrestador](https://i.imgur.com/KwKDb5P.png)
 * Prestador:
