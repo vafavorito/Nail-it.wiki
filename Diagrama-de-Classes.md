@@ -5,10 +5,10 @@
 ## Dicionário de Dados
 #### Esse dicionário de dados descreve resumidamente a identidade conceitual de cada classe.
 
-> Classe: é considerado um objeto pelo qual temos interesse em guardar informações a seu respeito.
-> Atributo: Os atributos são as características das classes que desejamos guardar.
-> Tipo: podem ser: simples, composto, multivalorado e determinante. 
-> Domínio: podem ser numérico, texto, data e boleano. 
+#### Classe: é considerado um objeto pelo qual temos interesse em guardar informações a seu respeito.
+#### Atributo: Os atributos são as características das classes que desejamos guardar.
+#### Tipo: podem ser: simples, composto, multivalorado e determinante. 
+#### Domínio: podem ser numérico, texto, data e boleano. 
 
 
 #### Classes presentes no diagrama:
