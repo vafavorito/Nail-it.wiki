@@ -10,7 +10,7 @@
 ![CarteiraPrestador](https://i.imgur.com/KwKDb5P.png)
 * Prestador;
 ![prestador](https://i.imgur.com/SgFtDPU.png)
-* Formar de recebimento (prestador);
+* Formas de recebimento (prestador);
 ![formas de receb](https://i.imgur.com/ecFIZtk.png)
 * Serviço;
 ![serviço](https://i.imgur.com/O5ih8lj.png)
