@@ -9,11 +9,18 @@
 * Carteira do Prestador;
 ![CarteiraPrestador](https://i.imgur.com/KwKDb5P.png)
 * Prestador;
+![prestador](https://i.imgur.com/SgFtDPU.png)
 * Formar de recebimento (prestador);
+![formas de receb](https://i.imgur.com/ecFIZtk.png)
 * Serviço;
+![serviço](https://i.imgur.com/O5ih8lj.png)
 * Cliente;
+![cliente](https://i.imgur.com/YsiZasd.png)
 * Pagamento;
+![pagamento](https://i.imgur.com/2N2LAjU.png)
 * Prestação de serviço;
+![presServiço](https://i.imgur.com/mJaXoGE.png)
 * Agendamento;
+![Agendamento](https://i.imgur.com/9ZvhglT.png)
 
 
