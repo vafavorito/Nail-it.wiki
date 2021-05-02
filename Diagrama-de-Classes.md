@@ -21,7 +21,7 @@
 * Serviço:
 ![serviço](https://i.imgur.com/O5ih8lj.png)
 * Cliente:
-![cliente](https://i.imgur.com/YsiZasd.png)
+![cliente](https://i.imgur.com/8DpwcXV.png)
 * Pagamento:
 ![pagamento](https://i.imgur.com/2N2LAjU.png)
 * Prestação de serviço:
