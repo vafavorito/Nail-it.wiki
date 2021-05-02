@@ -1,5 +1,5 @@
 
- ![Diagramas de classes](https://i.imgur.com/545okRY.jpg)
+ ![Diagramas de Domínio](https://i.imgur.com/545okRY.jpg)
 
 ***
 ## Dicionário de Dados
