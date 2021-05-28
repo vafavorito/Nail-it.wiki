@@ -12,6 +12,6 @@
 
 * [Protótipo](https://github.com/vafavorito/Nail-it/wiki/Prot%C3%B3tipo)
 * [Diagrama de dominío](https://github.com/vafavorito/Nail-it/wiki/Diagrama-de-Dom%C3%ADnio-e-Dicion%C3%A1rio-de-Dados)
-* [Diagrama de sequência](https://github.com/vafavorito/Nail-it/wiki/Diagrama-de-Sequ%C3%AAncia)
+* [Interação entre usuário e protótipo  ](https://github.com/vafavorito/Nail-it/wiki/Diagrama-de-Sequ%C3%AAncia)
 
 
