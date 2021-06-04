@@ -1,8 +1,8 @@
 ## Cliente
 ### Atividades Obrigatórias
 * Escolha dos serviços desejados
-* Escolhe dos prestadores de serviços
-* Descreve os serviços detalhadamente
+* Escolher dos prestadores de serviços
+* Descrever os serviços detalhadamente
 * Agendar o atendimento no dia que lhe agrada
 * Avaliar o serviço do prestador após a execução por parte do profissional
 * Realizar o pagamento
@@ -11,7 +11,7 @@
 
 ## Prestador
 ### Atividades Obrigatórias
-* Solicita afiliação com a Nail It
+* Solicitar afiliação com a Nail It
 * Verificar as descrições de cada serviço (Data de Agendamento e Situação do Serviço)
 * Aprovar os serviços dos quais deseja executar
 * Realizar o serviço na data agendada
