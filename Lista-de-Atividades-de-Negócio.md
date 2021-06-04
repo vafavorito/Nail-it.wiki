@@ -1,5 +1,5 @@
 ## Cliente
-### Atividades Orbigatórias
+### Atividades Obrigatórias
 * Escolha dos serviços desejados
 * Escolhe dos prestadores de serviços
 * Descreve os serviços detalhadamente
