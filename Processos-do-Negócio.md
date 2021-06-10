@@ -3,7 +3,7 @@
 
  O prestador deseja se afiliar a empresa
 
-![O prestador deseja se afiliar a empresa](https://i.imgur.com/t3CM7xW.png)
+![O prestador deseja se afiliar a empresa](https://i.imgur.com/FTUO3Q8.png)
 
 
 ## Solicitação e Agendamento de um serviço
