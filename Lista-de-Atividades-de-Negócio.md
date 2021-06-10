@@ -1,7 +1,7 @@
 ## Cliente
 ### Atividades Obrigatórias
 * Escolha dos serviços desejados
-* Escolher dos prestadores de serviços
+* Escolha dos prestadores de serviços
 * Descrever os serviços detalhadamente
 * Agendar o atendimento
 * Realizar o pagamento
@@ -18,10 +18,10 @@
 
 ## Nail It
 ### Atividades Obrigatórias
-* Facilita o cliente de encontrar o prestador correto para o serviço desejado
-* Facilita o prestador de encontrar o serviço do qual é capaz de solucionar
-* Facilita o pagamento e recebimento dos créditos do serviço
-* Facilita o registro de motivos de recusa de serviços por parte do prestador
-* Facilita o registro de agendamentos
-* Facilita o registro de pagamentos
+* Facilitar os clientes de encontrar o prestador correto para o serviço desejado
+* Facilitar os prestadores de encontrar o serviço do qual é capaz de solucionar
+* Facilitar os pagamentos e recebimentos dos créditos do serviço
+* Registrar os motivos de recusa de serviços por parte do prestador
+* Registrar os agendamentos
+* Registrar os pagamentos
 * Avaliar, aprovar e cadastrar novos prestadores
