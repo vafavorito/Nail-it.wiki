@@ -21,7 +21,7 @@
 * Facilita o cliente de encontrar o prestador correto para o serviço desejado
 * Facilita o prestador de encontrar o serviço do qual é capaz de solucionar
 * Facilita o pagamento e recebimento dos créditos do serviço
-* Registro de motivos de recusa de serviços por parte do prestador
-* Registro de agendamentos
-* Registro de pagamentos
+* Facilita o registro de motivos de recusa de serviços por parte do prestador
+* Facilita o registro de agendamentos
+* Facilita o registro de pagamentos
 * Avaliar, aprovar e cadastrar novos prestadores
