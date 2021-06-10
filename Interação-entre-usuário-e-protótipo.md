@@ -2,3 +2,7 @@
 ![2](https://i.imgur.com/7JyrwOI.png)
 ![3](https://i.imgur.com/fBETIPh.png)
 ![4](https://i.imgur.com/gdqDQsT.png)
+![5](https://i.imgur.com/0mDfxxz.png)
+![6](https://i.imgur.com/99iMdwL.png)
+![7](https://i.imgur.com/mTelcWi.png)
+![8](https://i.imgur.com/pZvq626.png)
