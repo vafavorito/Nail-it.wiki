@@ -1,4 +1,4 @@
-![1](https://i.imgur.com/GxD9c21.png)
-![2](https://i.imgur.com/x3Yvpy1.png)
-![3]([Imgur](https://i.imgur.com/x3Yvpy1.png))
-
+![1](https://i.imgur.com/q6KQOIy.png)
+![2](https://i.imgur.com/7JyrwOI.png)
+![3](https://i.imgur.com/fBETIPh.png)
+![4](https://i.imgur.com/gdqDQsT.png)
