@@ -8,26 +8,27 @@
 * #### Classe: é considerado um objeto pelo qual temos interesse em guardar informações a seu respeito.
 * #### Descrição: Descreve as funções das classes e atributos. 
 * #### Atributo: Os atributos são as características das classes que desejamos guardar.
-* #### Tipo: podem ser: simples, composto, multivalorado e determinante. 
-* #### Domínio: podem ser numérico, texto, data e boleano. 
+* #### Tipo: Podem ser numérico, texto, data e boleano. 
 
 
 #### Classes:
 * Carteira do Prestador:
-![CarteiraPrestador](https://i.imgur.com/KwKDb5P.png)
+![CarteiraPrestador](https://i.imgur.com/8rrP1iI.png)
 * Prestador:
-![prestador](https://i.imgur.com/SgFtDPU.png)
+![prestador](https://i.imgur.com/akuCWMh.png)
 * Formas de recebimento (prestador):
-![formas de receb](https://i.imgur.com/ecFIZtk.png)
+![formas de receb](https://i.imgur.com/DfuSQzs.png)
 * Serviço:
-![serviço](https://i.imgur.com/O5ih8lj.png)
+![serviço](https://i.imgur.com/ICozXIc.png)
 * Cliente:
-![cliente](https://i.imgur.com/8DpwcXV.png)
+![cliente](https://i.imgur.com/Un6SZp6.png)
 * Pagamento:
-![pagamento](https://i.imgur.com/2N2LAjU.png)
+![pagamento](https://i.imgur.com/9XENgCt.png)
 * Prestação de serviço:
-![presServiço](https://i.imgur.com/mJaXoGE.png)
+![presServiço](https://i.imgur.com/2BtEj19.png)
 * Agendamento:
-![Agendamento](https://i.imgur.com/9ZvhglT.png)
+![Agendamento](https://i.imgur.com/Y189u9a.png)
+* Agenda do prestador:
+![agen prest](https://i.imgur.com/SwwMcX5.png)
 
 
