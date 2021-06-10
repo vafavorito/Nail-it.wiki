@@ -1,5 +1,5 @@
 ## Diagrama de Domínio 
- ![Diagramas de Domínio](https://i.imgur.com/bg9cFSM.png)
+ ![Diagramas de Domínio](https://i.imgur.com/rISAlEO.png)
 
 ***
 ## Dicionário de Dados
